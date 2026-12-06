@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d18">
+  <title>Igor Game Library</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🎮 IGOR GAME LIBRARY</div>
+    <span>MINHA COLEÇÃO</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Sua biblioteca de jogos.</h1>
+      <p>Organize seus jogos favoritos em um só lugar.</p>
+      <label for="gameFiles" class="add-button">＋ Importar jogos</label>
+      <input id="gameFiles" type="file" multiple hidden>
+    </section>
+
+    <section class="library">
+      <h2>Minha biblioteca</h2>
+
+      <div class="filters">
+        <input id="search" placeholder="Buscar jogo...">
+        <select id="platform">
+          <option value="all">Todas as plataformas</option>
+          <option value="PC">PC</option>
+          <option value="PlayStation">PlayStation</option>
+          <option value="Xbox">Xbox</option>
+          <option value="Nintendo">Nintendo</option>
+          <option value="Outros">Outros</option>
+        </select>
+      </div>
+
+      <p id="counter">0 jogos</p>
+      <div id="games" class="games"></div>
+    </section>
+  </main>
+
+  <footer>IGOR GAME LIBRARY © 2026</footer>
+  <script src="app.js"></script>
+</body>
+</html>
