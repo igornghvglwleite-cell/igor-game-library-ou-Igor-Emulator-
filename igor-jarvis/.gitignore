@@ -1,0 +1,8 @@
+build/
+*.aab
+*.keystore
+*.jks
+assets/*.mp3
+assets/*.jpg
+assets/*.png
+.DS_Store
